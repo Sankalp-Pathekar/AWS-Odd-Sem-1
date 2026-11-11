@@ -1,2 +1,0 @@
-# AWS-Odd-Sem-1
-AWS LATEX CODES
