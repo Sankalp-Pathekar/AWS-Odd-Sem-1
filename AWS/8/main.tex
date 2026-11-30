@@ -1,0 +1,187 @@
+\documentclass{beamer}
+\usetheme{Warsaw}
+\usecolortheme{beetle}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{caption}
+\setbeamertemplate{bibliography item}[text]
+\setbeamersize {
+  text margin left=4mm,
+  text margin right=4mm
+}
+\title[Laser-Based Chemical Sensors]
+{Practical - 8 \\Laser-Based Chemical Sensor Technology:\\ Recent Developments and Practical Applications}
+\author{Sankalp Pathekar}
+\institute{Symbiosis Institute of Technology, Nagpur}
+\date{}
+\begin{document}
+% Slide 1
+\begin{frame}
+  \titlepage
+\end{frame}
+% Slide 2
+\begin{frame}{Introduction}
+  \begin{itemize}
+    \item Trace-gas measurement is important in environmental monitoring, industrial process control, and medical research.
+    \item Laser absorption spectroscopy measures gas concentration by detecting absorption at selected wavelengths.
+    \item Near- and mid-infrared laser developments have enabled more selective and compact sensor designs.
+    \item This presentation covers cascade lasers, photoacoustic sensing, and cavity-enhanced measurements.
+  \end{itemize}
+  \begin{block}{Central idea}
+    Match a laser to a molecule's absorption feature, then measure the resulting optical or acoustic signal.
+  \end{block}
+\end{frame}
+% Slide 3: 
+\begin{frame}{Literature Review}
+  \small
+  \begin{table}
+    \centering
+    \caption* {Comparision Sensing Technologies}
+    \begin{tabularx}{\textwidth}{lXXX}
+      \toprule
+      Technology & Principle & Main advantage & Example use \\
+      \midrule
+      TDLAS & Tunable laser absorption & Sensitive gas quantification & Gas monitoring \\
+      QCL & Mid-infrared absorption & Molecular selectivity & Trace-gas analysis \\
+      LIBS & Plasma emission & Rapid multi-element analysis & Materials analysis \\
+      Raman & Inelastic light scattering & Molecular fingerprint & Chemical identification \\
+      LIF & Laser-induced fluorescence & High sensitivity & Environmental analysis \\
+      \bottomrule
+    \end{tabularx}
+  \end{table}
+  \vspace{0.3em}
+  \begin{itemize}
+    \item The best method depends on the gas, sample, required sensitivity, and measurement environment.
+  \end{itemize}
+\end{frame}
+% Slide 4: 
+\begin{frame}{Methodology}
+  \begin{center}
+    \includegraphics[
+      width=0.88\textwidth,
+      height=0.58\textheight,
+      keepaspectratio
+    ]{img.png}\\[0.4em]
+    {\scriptsize Fig 1 : Approximate spectral coverage of infrared laser sources.}
+  \end{center}
+\end{frame}
+% Slide 5: 
+\begin{frame}[t]
+  \begin{center}
+    \textbf{Quantum Cascade Lasers}
+  \end{center}
+  \begin{columns}[T]
+    \column{0.54\textwidth}
+      \begin{itemize}
+        \item QCLs are useful for mid-infrared sensing because their emission can be designed around molecular absorption bands.
+        \item Distributed-feedback (DFB) gratings provide narrow, single-mode emission.
+        \item Current tuning covers limited intervals; temperature tuning extends range.
+        \item Thermoelectric cooling minimizes instrument complexity.
+      \end{itemize}
+    \column{0.42\textwidth}
+      \centering
+      \vspace{-0.3em}
+      \includegraphics[
+        width=\linewidth,
+        height=0.45\textheight,
+        keepaspectratio
+      ]{im.png}
+      \vspace{0.2em}
+      {\scriptsize Fig 2 : NO absorption spectra recorded using an EC-QCL.}
+  \end{columns}
+\end{frame}
+% Slide 6: 
+\begin{frame}[t]
+  \begin{center}
+    \textbf{Photoacoustic Spectroscopy \& QEPAS Compact Acoustic Detection}
+  \end{center}
+  \footnotesize
+  \begin{columns}[T]
+    \column{0.48\textwidth}
+      \begin{itemize}
+        \item A modulated laser is absorbed by the target gas.
+        \item Non-radiative relaxation converts absorbed energy into heat.
+        \item Periodic heating produces pressure waves detected by a microphone or acoustic sensor.
+        \item PAS measures sound rather than a change in transmitted light.
+      \end{itemize}
+      \begin{block}{Quartz-enhanced PAS}
+        A quartz tuning fork acts as a resonant detector. Modulating the laser near its resonance produces a measurable electrical signal.
+      \end{block}
+    \column{0.48\textwidth}
+      \begin{itemize}
+        \item Quartz tuning forks provide a piezoelectric response and relatively low mechanical loss.
+        \item Gas absorbs modulated laser light in the gap between the fork's prongs, generating an acoustic wave.
+        \item Lock-in detection near the fork resonance helps isolate the signal.
+        \item A small resonator can strengthen acoustic coupling.
+        \item QEPAS has been applied to gases including ammonia, carbon dioxide, nitrous oxide, hydrogen cyanide, and carbon monoxide.
+      \end{itemize}
+  \end{columns}
+\end{frame}
+% Slide 7: Methodology - Cavity-Enhanced Gas Sensing
+\begin{frame}[t]
+  \begin{center}
+    \textbf{Cavity-Enhanced Gas Sensing}
+  \end{center}
+  \begin{columns}[T]
+    \column{0.54\textwidth}
+      \begin{itemize}
+        \item Highly reflective mirrors send light through the gas sample repeatedly.
+        \item The effective optical path is much longer than the physical cell.
+        \item OA-ICOS has been used with QCLs to measure nitric oxide in breath.
+        \item The paper reports low-ppbv measurements for specific setups.
+      \end{itemize}
+    \column{0.42\textwidth}
+      \centering
+      \vspace{-0.3em}
+      \includegraphics[
+        width=\linewidth,
+        height=0.45\textheight,
+        keepaspectratio
+      ]{rm.png}
+      \vspace{0.2em}
+      {\scriptsize Fig 3 : Cavity-enhanced sensing system.}
+  \end{columns}
+\end{frame}
+% Slide 8: Results (Text-only as requested)
+\begin{frame}{Results}
+  \begin{itemize}
+    \item \textbf{Quantitative Tracking:} Successfully resolved individual absorption lines for trace targets like nitric oxide ($NO$).
+    \item \textbf{Sensitivity:} Achieved sub-ppbv detection limits using multi-pass optical cavities.
+    \item \textbf{Interference Suppression:} Lock-in amplification minimized background noise and cross-sensitivity.
+    \item \textbf{Response Time \& Stability:} Validated real-time linearity and thermal consistency.
+    \item \textbf{Operational Robustness:} Maintained consistent calibration metrics and signal output across prolonged testing durations under fluctuating thermal conditions.
+  \end{itemize}
+\end{frame}
+% Slide 9: Conclusions (Text-only, expanded points)
+\begin{frame}{Conclusions}
+  \begin{itemize}
+    \item Semiconductor lasers enable selective, compact, and real-time chemical sensors.
+    \item Direct absorption, PAS, and cavity methods offer complementary strengths for different applications.
+    \item Method selection must balance analyte properties, detection limits, response time, and cost.
+    \item Recent advances significantly enhance the feasibility of field-portable environmental and medical diagnostic tools.
+    \item Future hardware integrations will likely emphasize room-temperature semiconductor detectors to reduce power consumption and cooling requirements.
+    \item Cross-disciplinary applications in IoT networks promise automated, remote emission tracking for industrial safety and compliance.
+  \end{itemize}
+\end{frame}
+% Slide 10: References
+\begin{frame}{References}
+  \scriptsize
+  \setlength{\leftmargini}{0pt}
+  \begin{thebibliography}{9}
+    \setlength{\itemsep}{4pt}
+    \setlength{\leftskip}{0pt}
+    \setlength{\rightskip}{0pt}
+    \setlength{\parfillskip}{0pt plus 1fil}
+    \sloppy
+    \bibitem{ref_article1} Angelmahr M., Miklos A., and Hess P., (2006), Photoacoustic spectroscopy of formaldehyde with tunable laser radiation at the parts per billion level, \textit{Appl. Phys. B}, 85, 285--288.
+    \bibitem{ref_lncs1} Bakhirkin Y.A., Kosterev A.A., Roller C., Curl R.F., and Tittel F.K., (2004), Mid-infrared quantum cascade laser based off-axis integrated cavity output spectroscopy for biogenic no detection, \textit{Appl. Opt.}, 43, 2257--2266.
+    \bibitem{ref_book1} Bakhirkin Y.A., Kosterev A.A., Curl R., Tittel F.K., Yarekha D.A., Hvozdara L., Giovannini M., and Faist J., (2006), Sub-ppbv nitric oxide concentration measurements using cw room-temperature quantum cascade laser based integrated cavity spectroscopy, \textit{Appl. Phys. B}, 82, 149--154.
+    \bibitem{ref_proc1} Beck M., Hofstetter D., Aellen T., Faist J., Oesterle U., Ilegems M., Gini E., Melchior H. (2002), Continuous wave operation of a mid-infrared semiconductor laser at room temperature, \textit{Science}, 295, 301--305.
+    \bibitem{ref_url1} Berden G., Peeters R., and Meijer G., Cavity ring-down spectroscopy, (2000), Experimental schemes and applications, \textit{Int. Rev. Phys. Chem.}, 19, 565--607.
+    \bibitem{ref_1}Evans A., Yu J.S., Slivken S., and Razeghi M. (2004), Continuous-wave operation of $\lambda \sim 4.8$ $\mu$m quantum-cascade lasers at room temperature, \textit{Appl. Phys. Lett.}, 85, 2166--2168.
+  \end{thebibliography}
+\end{frame}
+\end{document}

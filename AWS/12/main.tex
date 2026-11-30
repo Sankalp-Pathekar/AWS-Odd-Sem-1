@@ -1,0 +1,51 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Practical 12}
+\rhead{26070521320}
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{Practical 12: \\Laser-Based Chemical Sensor Technology: Recent Advances and Applications \\\textbf {\\Peer Review}\\}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Reviewer's Comments}
+
+\begin{enumerate}[label=\arabic*.]
+  \item \textbf{Ambiguous ``both techniques'' exclusion in the abstract:} The abstract states that sensitivity and selectivity achieved by ``both techniques (excluding electrochemical sensors)'' are similar, even though the preceding sentence groups mass spectrometry (MS), gas chromatography (GC), and electrochemical sensors together as non-spectroscopic alternatives to laser spectroscopy.
+
+  \item \textbf{Contradictory mid-IR wavelength ranges in Section~1:} Section~1 states that fundamental vibrational bands lie from $3$ to $24\,\mu\text{m}$ and that DFB-QCLs operate at mid-IR wavelengths of $4\text{--}24\,\mu\text{m}$, while also noting ICLs in the $3\text{--}5\,\mu\text{m}$ region---without clarifying how $3\text{--}4\,\mu\text{m}$ is categorized or why QCL coverage starts at $4\,\mu\text{m}$ there while Section~2 highlights ${\sim}5.2\,\mu\text{m}$, $8.4\,\mu\text{m}$, $9.6\,\mu\text{m}$, and ${\sim}10\,\mu\text{m}$.
+
+  \item \textbf{Unexplained acronyms on first use in Section~1:} Abbreviations such as \textbf{PPLN} and \textbf{InGaAs/InAlAs} appear in the introduction without being spelled out at first mention.
+
+  \item \textbf{Inconsistent terminology for ``continuous-wave'':} The paper alternates between ``continuous wave,'' ``continuous-wave,'' and ``cw'' without defining \texttt{cw} consistently at its first occurrence in the body text.
+
+  \item \textbf{Lack of explanation of ``mode-hop-free'' tuning:} Section~2 introduces ``mode-hop-free operation'' and ``mode-hop-free fine-tuning'' for the external-cavity QCL without briefly explaining what a mode hop is or why avoiding mode hops matters for continuous spectral scanning.
+
+  \item \textbf{Missing pressure and line-broadening context in spectral examples:} Section~2 discusses resolving features separated by less than $0.006\,\text{cm}^{-1}$ using a $<30\,\text{MHz}$ linewidth, and Section~3 notes QEPAS operation up to atmospheric pressure, yet neither explains how operating pressure affects collisional line broadening and spectral resolution in trace gas sensing.
+
+  \item \textbf{Unexplained modulation frequency choice ($f_m = f_0 / 2$) in QEPAS:} Section~3 states that the laser wavelength is modulated at $f_m = f_0 / 2$ while demodulation occurs at $f_0$, without noting that this corresponds to standard $2f$ (second-harmonic) wavelength modulation spectroscopy.
+
+  \item \textbf{Undefined ``micro-resonator'' coupling in QEPAS:} Section~3 mentions adding a micro-resonator (and separately a gas-filled acoustic resonator) to increase effective interaction length, without explaining how micro-resonator tubes couple acoustically to the quartz tuning fork prongs.
+
+  \item \textbf{Unclear distinction between ``off-axis ICOS'' and ``integrated cavity output spectroscopy'':} Section~4 introduces off-axis ICOS (OA-ICOS) and then refers to ``integrated cavity output spectroscopy'' and ``cavity-enhanced'' setups without explaining why off-axis alignment is used to suppress optical cavity modes and noise compared with on-axis ICOS.
+
+  \item \textbf{Unclear ``online and off-line'' breath sampling workflow:} Section~4 notes that a compact sample cell is suitable for ``online and off-line measurements during a single breath cycle,'' without clarifying how breath is collected, stored, or delivered in off-line versus online operation.
+
+  \item \textbf{Missing clinical context for partitioning eNO:} Section~4 mentions partitioning NO contributions into ``alveolar and conducting airway regions'' for COPD and other respiratory conditions, without briefly explaining what clinical or physiological distinction that partitioning provides.
+
+  \item \textbf{Inconsistent chemical notation across text and references:} Across the prose and reference list, chemical species appear inconsistently (such as switching between formaldehyde and $\text{H}_2\text{CO}$, or listing mixed species groups without units or context), and several reference entries omit journal issue numbers.
+\end{enumerate}
+
+\end{document}

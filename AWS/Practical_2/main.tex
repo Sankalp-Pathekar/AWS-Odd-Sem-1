@@ -1,0 +1,72 @@
+\documentclass[12pt, a4paper]{article}
+\usepackage[
+    a4paper,
+    left=0.75in,
+    right=0.75in,
+    top=1in,
+    bottom=0.75in
+]{geometry}
+
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{multicol}
+\usepackage{lmodern}
+
+\pagestyle{fancy}
+\lhead{AI \& Pattern Recognition}
+\rhead{26070521320}
+\lfoot{Sankalp Pathekar}
+\rfoot{26070521320}
+
+\cfoot{\thepage}
+
+\title{Practical 2:\\Pattern Recognition and Machine Intelligence}
+\author{By Sankalp Pathekar}
+\date{}
+
+\begin{document}
+
+\maketitle
+\pagenumbering{arabic}
+
+\section{Foundations of Statistical Pattern Recognition}
+
+{\large Pattern recognition} is an integral sub-discipline of artificial intelligence that focuses on the \emph{automatic discovery of regularities} in high-dimensional empirical data. Through algorithmic formulation, these extracted regularities enable systems to perform decision-making, such as categorizing unseen inputs into discrete classes or generating continuous numerical estimates.
+
+\subsection{Data Representation and Feature Spaces}
+Before passing raw observations into a decision model, raw measurements must undergo feature transformation to reduce computational complexity and suppress noise:
+
+\begin{spacing}{1.5}
+In a formal statistical framework, every input sample is represented as a compact numerical vector. The goal of feature extraction is to project the original input into a lower-dimensional space where class boundaries become linearly or non-linearly separable.
+\end{spacing}
+
+\begin{itemize}
+    \item \textbf{Feature Extraction:} Formulates mathematical projections from high-dimensional sensor data to capture invariant characteristics.
+    \item \textbf{Dimensionality Reduction:} Methods like \textsc{Principal Component Analysis} eliminate redundant variance while retaining essential geometric structures.
+\end{itemize}
+\vfill
+\newpage
+\section{ Architectures and Classification Paradigms}
+
+\begin{multicols}{2}
+\paragraph{Discriminative Classifiers}
+{\sffamily Discriminative models learn decision boundaries directly between opposing classes without modeling underlying distributions.} Common examples include \textsf{Support Vector Machines (SVM)}, logistic regression, and multi-layer perceptrons.Core Concept: Focus on learning the decision boundary between classes. They directly model the conditional probability $P(Y \mid X)$—the probability of class $Y$ given input features $X$—without modeling how the data was generated.Primary Objective: Maximize separation margins between distinct class labels.Key Algorithms:Logistic RegressionSupport Vector Machines (SVM)Decision Trees and Random ForestsMulti-Layer Perceptrons (MLP) and Deep Neural NetworksKey Advantages:Higher classification accuracy on large, fully labeled datasets.Makes fewer assumptions about the true statistical distribution of the input features.Direct optimization makes them computationally efficient for decision tasks.
+
+\paragraph{Generative Classifiers}
+{\rmfamily Generative algorithms construct probabilistic class-conditional distributions to estimate posterior probabilities via Bayes' theorem.} These algorithms are suitable for detecting anomalies and handling missing attributes.Core Concept: Focus on learning the underlying probability distribution of each class. They model the joint probability distribution $P(X, Y)$ by calculating $P(X \mid Y) \cdot P(Y)$, then apply Bayes' Theorem to determine the most likely class.Primary Objective: Understand the full data generation mechanism for each individual category.Key Algorithms:Naive BayesLinear Discriminant Analysis (LDA)Gaussian Mixture Models (GMM)Hidden Markov Models (HMM)Key Advantages:Capable of generating new, synthetic sample data from learned distributions.Easily handles missing features by marginalizing over unknown variables.Converges to its asymptotic error rate faster with smaller datasets.
+\end{multicols}
+
+
+\vspace{1cm}
+
+\subsection{Model Optimization and Generalization}
+The central challenge in statistical learning is preventing empirical overfitting. Regularization penalties constrain weight magnitudes, improving performance on unseen evaluation data.
+
+\begin{spacing}{1.5}
+{While increasing model complexity minimizes empirical training error, \emph{cross-validation} ensures that the trained hypothesis generalizes effectively to out-of-sample data.}
+\end{spacing}
+
+\section*{Conclusion}
+\textbf{The project on LaTeX document layout, text formatting, and pattern recognition analysis was executed and completed successfully.}
+
+\end{document}

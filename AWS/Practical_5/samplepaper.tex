@@ -1,0 +1,335 @@
+\documentclass[runningheads]{llncs}
+\usepackage[a4paper, margin=1.in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+
+\begin{document}
+
+\title{Laser Based Chemical Sensor Technology:
+Recent Advances and Applications\thanks{Supported by organization x.}}
+
+\author{Sankalp Pathekar\inst{1}\orcidID{0000-1111-2222-3333} \and
+Saswata Dhali\inst{2}\orcidID{1111-2222-3333-4444}}
+
+\institute{Symbiosis Institute of Technology, Nagpur \and
+Presidency University, Bangalore\\
+\email{lncs@springer.com}\\
+\url{http://www.springer.com/gp/computer-science/lncs}}
+
+\maketitle                 
+\begin{abstract}
+There is an increasing need in many chemical sensing applications
+ranging from environmental science to industrial process control as well as medical
+diagnostics for fast, sensitive, and selective trace gas detection based on laser
+spectroscopy. The recent availability of continuous wave (cw) near infrared diode
+lasers, mid-infrared quantum cascade and interband cascade distributed feedback
+(QC and IC DFB) lasers as mid-infrared spectroscopic sources addresses this need.
+A number of spectroscopic techniques have been demonstrated. For example,
+the authors have employed infrared DFB QC and IC lasers for the detection and
+quantification of trace gases and isotopic species in ambient air by means of direct
+absorption, cavity-enhanced, and photoacoustic spectroscopy. These spectroscopic
+techniques offer an alternative to non-spectroscopic techniques such as mass
+spectrometry (MS), gas chromatography (GC) and electrochemical sensors. The
+sensitivity and selectivity that can be achieved by both techniques (excluding
+electrochemical sensors) are similar, but the sensor response time, instrumentation
+size and cost of ownership for spectroscopic techniques can be advantageous as
+compared to MS-GC spectrometry.
+
+\keywords{Laser absorption spectroscopy, cavity-enhanced and photoacoustic
+spectroscopy, near infrared diode lasers, mid infrared quantum cascade lasers,
+chemical sensing of trace gases.}
+\end{abstract}
+
+\section{Introduction}
+
+Infrared laser absorption spectroscopy (LAS) is an extremely effective tool for the
+detection and quantification of molecular trace gases. The demonstrated detection
+sensitivity of LAS ranges from ppmv, ppbv to even sub-ppbv levels depending on
+the specific gas species and the detection method employed (Curl and Tittel 2002).\\Tittel et al. 2003). The spectral region of fundamental  vibrational molecular 
+absorption bands from 3 to 24 µm is the most suitable for high sensitivity trace gas 
+detection. However, the usefulness of the laser spectroscopy in this region is 
+limited by the availability of convenient tunable laser sources. Real-world 
+applications require the laser source to be compact,  efficient, reliable and operate 
+at near room-temperatures. Existing options as shown in Fig. 4.1 include lead salt 
+diode lasers, coherent sources based on  difference frequency generation (DFG), 
+optical parametric oscillators (OPOs), tunable solid state lasers, quantum and 
+interband cascade lasers (QCLs and ICLs). Sensors based on lead salt diode lasers 
+are typically large in size and require cryogenic  cooling, since these lasers operate 
+at  
+temperatures <90 K. DFG sources  (especially bulk and waveguide PPLN 
+based) have been shown to be robust and compact (Yanagawa et al. 2005; Richter 
+et al.  2006).\\Recent advances QCLs and ICLs fabricated by band structure engineering offer 
+an attractive new source option for mid-infrared absorption spectroscopy with ultra
+high resolution and sensitivity (Kosterev et al. 2002a, b) (See Fig. 4.1). The most 
+technologically developed mid-infrared QC laser source to date is based on type-I 
+intersubband transitions in InGaAs/InAlAs heterostructures (Capasso et al. 2000; 
+Faist et al. 2002; Beck et al. 2002; Mann et al. 2003; Evans et al. 2004; Troccoli 
+et  al. 2004; Diehl et al. 2006). More recently ICLs based on type-II interband tran
+sition have been reported in the 3–5 µm region (Yang et al. 2002; Yang et al. 2004; 
+Bradshaw et al. 2004; Mansour et al. 2006).
+The vast majority of chemical substances have vibrational fundamental bands in 
+the 3–24 µm region, and the absorption of light by rotational– vibrational transitions .Pulsed and continuous wave (cw) DFB-QCLs allow the realization of  compact, 
+narrow linewidth sources combining single-frequency operation and  substantially 
+high powers (from tens to hundreds of milliwatts) at mid-IR  wavelengths (4–24 µm) 
+and temperatures that are attainable with  thermoelectric cooling. The large wave
+length coverage available with QCLs allows the  detection, quantification and moni
+toring of numerous molecular trace gas  species, especially those with resolved 
+rotational–vibrational spectra. The high QCL output power permits the use of 
+advanced detection techniques that  significantly improve the detection sensitivity of 
+trace gas species and decrease the complexity and size of the overall trace gas sensor 
+architecture. This includes photoacoustic, laser absorption and cavity-enhanced spec
+troscopy. For example, in cavity  ringdown spectroscopy (CRDS) (Berden et al. 
+2000) and integrated cavity output spectroscopy (ICOS), an effective absorption 
+pathlength of hundreds of meters can be obtained in a compact device (Bakhirkin et 
+al. 2004). In the following sections, a number of examples of laser-based  analytical 
+techniques based on absorption spectroscopy, laser photoacoustic spectroscopy and 
+cavity-enhanced spectroscopy will be presented
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{img.png}
+    \caption{Infrared laser sources and spectral coverage. PPLN, periodically poled lithium niobate;
+DFB, distributed feedback; OPSL, optically pumped solid state laser; DFG, difference frequency
+generation; OPO, optical parametrical oscillator; OPA, optical parametric amplifier; QPM, quasi
+phase matched; IC, interband cascade; QC, quantum cascade}
+    \label{fig:laser_wavelength_coverage}
+\end{figure}
+
+\section{Chemical Sensing Based on Tunable Thermoelectrically Cooled CW Quantum Cascade Lasers}
+The development of laser spectroscopic techniques strongly relies on increasing the
+availability of new tunable laser sources. For applications in the mid-IR molecular
+fingerprint region, QCLs have proved to be convenient and reliable light sources
+for the spectroscopic detection of trace gases (Capasso et al. 2000). Spectroscopic
+applications usually require single-frequency operation. This is achieved by introducing a DFB structure into the QCL active region. Although DFB QCLs show
+high performance and reliability characteristics, the range of wavelength tuning of
+the emitted laser radiation is limited by the wavelength tuning range of the DFB structures. Typically the maximum thermal tuning range of DFB-QCLs is $\sim$2 cm$^{-1}$
+achieved by laser current injection control or 10 cm$^{-1}$ by varying the temperature of
+the QCL chip. The development of bound-to-continuum QC lasers (Faist et al.
+2001) has addressed the issue of wide frequency tunability. Bound-to-continuum
+QC lasers have an intrinsically broader gain profile, because the lower state of the
+laser transition is a relatively broad continuum.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Laser Based Chemical Sensor Technology: Recent Advances and Applications}
+    \label{tab:laser_sensor_technology}
+    \begin{tabular}{|c|c|c|c|}
+        \hline
+        \textbf{Technology} & \textbf{Principle} & \textbf{Advantages} & \textbf{Applications} \\
+        \hline
+        TDLAS & 
+        Laser absorption & 
+        High sensitivity & 
+        Gas sensing \\
+        \hline
+        QCL & 
+        Mid-IR absorption & 
+        High selectivity & 
+        Trace gas detection \\
+        \hline
+        LIBS & 
+        Laser-induced plasma & 
+        Rapid, multi-element detection & 
+        Chemical analysis \\
+        \hline
+        Raman & 
+        Inelastic scattering & 
+        Molecular fingerprinting & 
+        Chemical identification \\
+        \hline
+        LIF & 
+        Laser-induced fluorescence & 
+        High sensitivity & 
+        Environmental monitoring \\
+        \hline
+    \end{tabular}
+\end{table}
+ A luminescence spectrum of 
+A FWHM (full width at half maximum) of
+$297~\text{cm}^{-1}$ at room temperature was observed for
+$\lambda \approx 10~\mu\text{m}$ QCL devices employing
+bound-to-continuum transitions (Maulini et al., 2004).
+To take advantage of the broadband gain of such QCLs,
+an external cavity (EC) configuration can be used for
+wavelength selection (Wysocki et al., 2005; Peng et al.,
+2003). Recently, even broader gain profiles with FWHM of
+$\sim 350~\text{cm}^{-1}$ were achieved by using a
+heterogeneous quantum cascade structure based on two
+bound-to-continuum designs emitting at $8.4$ and
+$9.6~\mu\text{m}$ (Maulini et al., 2006).
+
+The development of a QC laser spectrometer for high-resolution
+spectroscopic applications and multi-species trace gas detection
+in the mid-IR through the design and implementation of a novel
+EC-QCL architecture is described by Wysocki et al. (2005).
+The instrument depicted in Fig.~4.2 employs a piezo-activated
+cavity mode-tracking system for mode-hop-free operation.
+The mode-tracking system provides independent control of the
+EC length, diffraction grating angle, and laser current.
+
+The system performance and spectroscopic application capability
+was demonstrated by studying the nitric oxide (NO) absorption
+feature at $\sim 1945~\text{cm}^{-1}$ with a gain medium
+operating at $\sim 5.2~\mu\text{m}$. The EC-QCL exhibited a
+coarse tuning range of $\sim 35~\text{cm}^{-1}$ and a continuous,
+mode-hop-free fine-tuning range of $1.2~\text{cm}^{-1}$,
+as shown in Fig.~4.3.
+
+Wide wavelength tunability and a narrow laser linewidth of
+$<30~\text{MHz}$, which allowed resolving spectral features
+separated by less than $0.006~\text{cm}^{-1}$ (see the inset
+of Fig.~4.3), make such an EC-QCL an excellent light source
+suitable for high-resolution spectroscopic applications and
+multiple-species trace gas detection.
+
+The flexibility of this arrangement makes it possible to use it
+with other QC lasers at other wavelengths without changing
+the EC configuration.
+
+
+\section{Trace Gas Detection Based on Laser Photoacoustic Spectroscopy}
+Photoacoustic spectroscopy (PAS), based on the photoacoustic effect, in which
+acoustic waves result from the absorption of laser radiation by a selected target
+compound in a specially designed cell, is an effective method for sensitive trace 
+gas detection. In contrast to other infrared absorption techniques, PAS is an
+indirect technique in which the effect on the absorbing medium and not the direct
+light absorption is detected. Light absorption results in a transient temperature
+effect, which then translates into kinetic energy or pressure variations in the
+absorbing medium via non-radiative relaxation processes that can be detected
+with a sensitive microphone. PAS is ideally a background-free technique, since
+the signal is generated only by the absorbing gas. However, background signals
+can originate from nonselective absorption of the gas cell windows (coherent
+noise) and external acoustic (incoherent) noise. PAS signals are proportional to
+the pump laser intensity and therefore, PAS is most effective with high power
+laser excitation. A sensitivity of 8 ppmv was demonstrated with only 2 mW of
+modulated diode laser power in the CH$_{4}$
+overtone region (Liang et al. 2000;
+Gomes et al. 2006). The implementation of high power cw DFB-QCL excitation in
+the fundamental absorption region leads to considerably improved trace gas
+detection sensitivity.
+
+A recently introduced novel approach to photoacoustic detection of trace gases 
+utilizing a quartz tuning fork (QTF) as a sharply resonant acoustic transducer was 
+first reported in 2002 (Kosterev et al. 2002c; Kosterev et al. 2005a). The basic idea 
+of quartz-enhanced photoacoustic spectroscopy (QEPAS) is to invert the common 
+PAS approach and accumulate the acoustic energy not in a gas-filled cell but in a sharply resonant acoustic transducer. A natural candidate for such an transducer is 
+crystal quartz, because it is a low-loss piezoelectric material. A variety of packaged 
+quartz crystals for use in timing applications is commercially available. Readily 
+available low-frequency quartz elements are quartz tuning forks (QTF) intended for 
+use in electronic clocks as frequency standards. These QTFs resonate at 32\,768 
+($2^{15}$) Hz in vacuum. A typical QEPAS absorption detection module (ADM) consisting of a QTF equipped with a micro-resonator is shown in Fig. 3. Only the symmetric vibration of a QTF (i.e. when the two QTF prongs bend in opposite directions) is piezo-electrically active. The laser beam is focused between the prongs of the QTF and its wavelength is modulated at $f_m = f_0 / 2$ frequency, where $f_0$ is the QTF resonant frequency. A lock-in amplifier is used to demodulate the QTF response at $f_0$. Spectral data can be acquired if the laser wavelength is scanned. To increase the effective interaction length between the radiation-induced sound and the QTF, an acoustic gas-filled resonator can be added similarly as in the traditional PAS approach.
+
+Acoustically, a QTF is a quadrupole, which results in excellent environmental noise immunity. Sound waves from distant acoustic sources tend to move the QTF prongs in the same direction, thus resulting in no photoacoustic response. Advantages of QEPAS compared to conventional resonant photoacoustic spectroscopy include QEPAS sensor immunity to environmental acoustic noise, a simple absorption detection module design, no spectrally selective element is required, applicable over a wide range of pressures, including atmospheric pressure and its capability to analyze small gas samples, down to 1 mm$^{3}$ in volume.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{im.png}
+    \caption{Nitric oxide absorption spectra measured at different EC-QCL grating angles.}
+    \label{fig:no_absorption_spectra}
+\end{figure}
+
+\section{Trace Gas Sensors Using a High-Finesse Optical Cavity}
+A gas analyzer based on a continuous-wave mid-infrared quantum cascade laser 
+operating at $\sim$5.2 $\mu$m and on off-axis integrated cavity output spectroscopy (OA-ICOS) 
+has been developed to measure NO concentrations in human breath (Bakhirkin et al. 
+2004). A compact sample cell, 5.3 cm in length and with a volume of $\sim$80 cm$^{3}$, which 
+is suitable for online and off-line measurements during a single breath cycle, was 
+designed and tested. A noise-equivalent (signal-to-noise ratio of 1) sensitivity of 
+10 ppbv of NO was achieved. The combination of ICOS with wavelength modulation 
+resulted in a 2 ppbv noise-equivalent sensitivity. The total data acquisition and averaging time was 15 s in both cases. In 2005, a pulsed, non-cryogenic cavity-enhanced 
+spectrometer that operates at 5.2 $\mu$m was developed (Silva et al. 2005).
+Subsequently, a nitric oxide sensor based on a thermoelectrically cooled, cw 
+DFB QCL laser operating at 5.45 $\mu$m (1835 cm$^{-1}$) and off-axis ICOS combined with 
+a wavelength-modulation technique was developed to determine NO concentrations 
+at the sub-ppbv levels that are essential for a number of applications, such as 
+medical diagnostics (specifically in detecting NO in exhaled human breath) and 
+environmental monitoring (Bakhirkin et al. 2006; McCurdy et al. 2006). Exhaled 
+nitric oxide (eNO) is an important biomarker in many respiratory diseases (Namjou 
+et al. 2006). 
+
+Exhaled NO levels have been extensively studied in asthma. These 
+measurements may be clinically useful in other chronic respiratory conditions, such 
+as chronic obstructive pulmonary disease, particularly if the NO contributions are 
+partitioned into alveolar and conducting airway regions. eNO levels are generally 
+in the range of 4--15 ppbv in healthy human subjects and 10--160 ppbv in subjects 
+with untreated asthma when breath is collected at the standard 3 L min$^{-1}$, in accordance with the American Thoracic Society recommendations.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\columnwidth]{rm.png}
+    \caption{Exhaled nitric oxide (eNO) profile measured during a single breath cycle.}
+    \end{figure}
+
+\section{Conclusions}
+Compact, sensitive, and selective gas sensors based on near infrared and mid-
+infrared semiconductor lasers have been demonstrated to be effective in numerous real-world applications. These applications include such diverse fields as
+environmental monitoring (e.g. CO, CO$_{2}$, CH$_{4}$ and H$_{2}$CO are important carbon
+gases in global warming and ozone depletion studies), industrial emission
+measurements (e.g. fence line perimeter monitoring in the petrochemical industry, combustion sites, waste incinerators, down gas well monitoring, gas pipeline
+and compressor station safety), urban (e.g. automobile traffic, power generation)
+and rural emissions (e.g. horticultural greenhouses, fruit storage and rice agroecosystems), chemical analysis and process control for manufacturing processes
+(e.g. semiconductor, pharmaceutical, food), detection of medically important
+molecules (e.g. NO, CO, CO$_{2}$, NH$_{3}$, C$_{2}$H$_{6}$ and CS$_{2}$), toxic gases, drugs, and explosives relevant to law enforcement and public safety, and spacecraft habitat air quality and planetary atmospheric science (e.g. such planetary gases as H$_{2}$O, CH$_{4}$,
+CO, CO$_{2}$ and C$_{2}$H$_{2}$).
+
+\begin{thebibliography}{8}
+\bibitem{ref_article1}
+Angelmahr M., Miklos A., and Hess P., (2006), Photoacoustic spectroscopy of formaldehyde
+with tunable laser radiation at the parts per billion level, Appl. Phys. B, 85, 285–288.
+
+\bibitem{ref_lncs1}
+Bakhirkin Y.A., Kosterev A.A., Roller C., Curl R.F., and Tittel F.K., (2004), Mid-infrared
+quantum cascade laser based off-axis integrated cavity output spectroscopy for biogenic no
+detection, Appl. Opt., 43, 2257–2266.
+
+\bibitem{ref_book1}
+Bakhirkin Y.A., Kosterev A.A., Curl R., Tittel F.K., Yarekha D.A., Hvozdara L., Giovannini
+M., and Faist J., (2006), Sub-ppbv nitric oxide concentration measurements using cw
+room-temperature quantum cascade laser based integrated cavity spectroscopy, Appl.
+Phys. B, 82, 149–154.
+
+\bibitem{ref_proc1}
+Beck M., Hofstetter D., Aellen T., Faist J., Oesterle U., Ilegems M., Gini E., Melchior H. (2002),
+Continuous wave operation of a mid-infrared semiconductor laser at room temperature,
+Science, 295, 301–305.
+
+\bibitem{ref_url1}
+Berden G., Peeters R., and Meijer G., Cavity ring-down spectroscopy, (2000), Experimental
+schemes and applications, Int. Rev. Phys. Chem., 19, 565–607.
+
+\bibitem{ref_1}Evans A., Yu J.S., Slivken S., and Razeghi M. (2004), Continuous-wave operation of $\lambda \sim 4.8$ $\mu$m 
+quantum-cascade lasers at room temperature, Appl. Phys. Lett., 85, 2166–2168.
+
+\bibitem{ref_2}Faist J., Hofstetter D., Beck M., Aellen T., Rochat M., and Blaser S. (2002), Bound-to-continuum 
+and two-phonon resonance quantum-cascade lasers for high duty cycle, high temperature 
+operation, IEEE J. Quantum Electron., 38, 533–546.
+
+\bibitem{ref_3}Faist J., Beck M., Aellen T., and Gini E. (2001), Quantum cascade laser based on 
+bound-to-continuum transition, Appl. Phys. Lett., 78, 147–149.
+
+\bibitem{ref_4}Gomes M., Da Silva M., Miklos A., Falkenroth A., and Hess P. (2006), Photoacoustic measurement 
+of N$_{2}$O concentrations in ambient air with a pulsed optical parametric oscillator, Appl. Phys. 
+B, 82, 329–336.
+
+\bibitem{ref_5}Horstjann M., Bakhirkin Y.A., Kosterev A.A., Curl R.F., and Tittel F.K. (2004), Formaldehyde 
+sensor using interband cascade laser based quartz-enhanced photoacoustic spectroscopy, Appl. 
+Phys. B, 79, 799–803.
+
+\bibitem{ref_utrl1}Kosterev A.A., Curl R.F., Tittel F.K., Köhler R., Gmachl C., Capasso F., Sivco D.L., Cho A.Y., 
+Wehe S., and Allen M. (2002b), Thermoelectrically cooled quantum cascade laser based sensor for the continuous monitoring of ambient atmospheric carbon monoxide, Appl. Opt., 41, 1169–1173.
+
+\bibitem{kos}Kosterev A.A. and Tittel F.K. (2002a), Chemical sensors based on quantum cascade lasers, IEEE 
+J. Quantum Electron., 38, 582–591.
+
+\bibitem{kosq}Kosterev A.A. and Tittel F.K. (2004a), Ammonia detection by use of quartz-enhanced photoacoustic spectroscopy with a near-IR telecommunication diode laser, Appl. Opt., 43, 6213–6217. 
+
+\bibitem{kos5}Kosterev A.A., Tittel F.K., Serebryakov D., Malinovsky A., and Morozov A. (2005a), Applications 
+of quartz tuning fork in spectroscopic gas sensing, Rev. Sci. Instrum., 76, 043105.
+
+\bibitem{kos6}Kosterev A.A., Mosely T.S., and Tittel F.K. (2006), Impact of humidity on quartz enhanced 
+photoacoustic spectroscopy based detection of HCN, Appl. Phys. B, 85, 295–300.
+\end{thebibliography}
+\end{document}
